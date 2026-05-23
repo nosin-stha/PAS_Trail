@@ -4,7 +4,7 @@ import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
-import pet_adopion_system.MySqlConnector;
+import database.MySqlConnector;
 
 public class OtpDAO {
 

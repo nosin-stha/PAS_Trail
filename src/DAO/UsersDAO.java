@@ -7,7 +7,7 @@ import java.sql.ResultSet;
 import model.AdopterData;
 import model.ProviderData;
 
-import pet_adopion_system.MySqlConnector;
+import database.MySqlConnector;
 
 public class UsersDAO {
 

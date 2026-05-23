@@ -6,7 +6,7 @@ package DAO;
 
 import java.sql.Connection;
 import model.UserData;
-import pet_adopion_system.MySqlConnector;
+import database.MySqlConnector;
 import java.sql.PreparedStatement;
 
 /**
