@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/pet_adopion_system/Pet_Adopion_System.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/pet_adopion_system/Db.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/pet_adopion_system/MySqlConnector.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/view/SignUp.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/view/LogIn.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/model/UserData.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/DAO/UserDao.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/Controller/OTPController.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/Controller/SignUpController.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/DAO/OtpDAO.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/DAO/UsersDAO.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/model/ProviderData.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/model/AdopterData.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/utils/OTPGenerator.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/utils/EmailService.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/view/SignupWindow.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/view/OTPWindow.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/view/ProviderExtraWindow.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/model/SessionData.java</file>
+            <file>file:/C:/Users/Dell/OneDrive/Documents/NetBeansProjects/Pet_Adopion_System/src/MainApp/MainPAS.java</file>
+        </group>
+    </open-files>
+</project-private>
